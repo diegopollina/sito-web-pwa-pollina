@@ -1,0 +1,22 @@
+{
+  "name": "La mia PWA su GitHub Pages",
+  "short_name": "PWA Lab",
+  "description": "Esercitazione di trasformazione di un sito statico in Progressive Web App",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
